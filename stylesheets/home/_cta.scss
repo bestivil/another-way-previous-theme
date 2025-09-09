@@ -1,0 +1,34 @@
+.cta {
+  position: relative;
+  background: url($home-cta__bgnd-texture) no-repeat 100% 100%
+    var(--brand-yellow);
+  z-index: 10;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    padding: 57px 32px;
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+    }
+  }
+
+  &__text {
+    --highlight: #253b39;
+    text-transform: uppercase;
+    font-size: 40px;
+    line-height: 1;
+    color: #253b39;
+    margin: 0;
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 700;
+  }
+
+  .btn {
+    transform: translateY(-4px);
+  }
+}

@@ -1,0 +1,59 @@
+.home-media {
+  position: relative;
+  background-color: var(--brand-yellow);
+  background: url($home-texture--yellow) no-repeat var(--brand-yellow);
+  background-size: cover;
+  padding: 138px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  &__container {
+    width: 100%;
+    max-width: 720px;
+    z-index: 10;
+    position: relative;
+    border-radius: 20px;
+    box-shadow: -15px 15px 24px 2px rgba(0, 0, 0, 0.15);
+  }
+
+  &__container::after,
+  &__container::before {
+    position: absolute;
+    display: block;
+    content: "";
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  &__container::before {
+    top: -80px;
+    left: -148px;
+    width: 346px;
+    height: 308.589px;
+    flex-shrink: 0;
+    background: url($home-squiggle--teal) no-repeat;
+    background-size: cover;
+  }
+
+  &__container::after {
+    bottom: -58px;
+    right: -124px;
+    width: 346px;
+    height: 308.589px;
+    flex-shrink: 0;
+    background: url($home-squiggle--pink) no-repeat;
+    background-size: cover;
+  }
+}
+
+.media__embed {
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  iframe {
+    display: block;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+  }
+}

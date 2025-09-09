@@ -1,0 +1,57 @@
+.hamburger-dropdown {
+  &.active .icon {
+    border-color: #2f4341 !important;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+}
+.hamburger-panel {
+  .revamped {
+    width: 420px;
+    border: 1px solid #2f4341;
+    border-radius: 8px;
+    padding: 24px;
+
+    --d-sidebar-link-color: #2f4341;
+    --d-sidebar-link-icon-color: #2f4341;
+  }
+  .sidebar-row {
+    border-color: #2f4341 !important;
+    padding: 0;
+
+    .sidebar-section-header-text {
+      font-weight: bold;
+      font-size: 18px;
+      color: #2f4341;
+    }
+  }
+
+  [data-list-item-name="everything"],
+  [data-list-item-name="review"],
+  [data-list-item-name="faq"],
+  [data-list-item-name="upcoming-events"],
+  [data-list-item-name="custom-link-1"],
+  [data-list-item-name="about"],
+  [data-list-item-name="anniversaries"],
+  [data-list-item-name="birthdays"] {
+    display: none;
+  }
+  [data-section-name="categories"],
+  [data-section-name="tags"] {
+    display: none;
+  }
+
+  [data-section-name="changemaker-community"] {
+    order: -10;
+  }
+
+  [data-section-name="important-dates"] {
+    .icon {
+      display: none;
+    }
+  }
+  .sidebar-custom-sections {
+    display: flex;
+    flex-direction: column;
+  }
+}

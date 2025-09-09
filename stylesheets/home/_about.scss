@@ -1,0 +1,112 @@
+.home-about {
+  position: relative;
+  background: url($home-about__amy) no-repeat;
+  background-size: 880px auto;
+  background-position: calc(50% + 250px) 100%;
+  z-index: 10;
+
+  .wrap {
+    padding-top: 115px;
+    padding-bottom: 64px;
+  }
+
+  &__content {
+    padding: 32px;
+    max-width: 440px;
+    background: rgba(255,255,255,.9);
+    border-radius: 2rem;
+    p {
+      margin: 0 0 1.25em;
+      font-size: 20px;
+      line-height: 1.16;
+    }
+
+    @media(min-width: 1024px) {
+      margin-left: 56px;
+      padding-left: 32px;
+      padding-right: 32px;
+      p {
+        font-size: 24px; 
+      }
+
+    }
+  }
+
+  &__heading {
+    --highlight: var(--brand-pink);
+    margin: 0 0 16px;
+    font-size: 40px;
+    line-height: 1;
+    color: #253b39;
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    strong {
+      display: block;
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+
+    * {
+      margin: 0 auto 18px 0;
+    }
+
+    .btn-text {
+      display: flex;
+      text-transform: uppercase;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 24px;
+      gap: 4px;
+    }
+  }
+
+  &--muted {
+    height: 780px;
+    background: url($home-who__aside) no-repeat;
+    background-color: var(--brand-teal);
+    background-size: 1075px auto;
+    background-position: calc(50% + 290px) 100%;
+    color: #fff;
+
+    &::before {
+      position: absolute;
+      display: block;
+      content: "";
+      pointer-events: none;
+      z-index: -1;
+      width: 203px;
+      height: 120px;
+      left: 0;
+      bottom: 0;
+      flex-shrink: 0;
+      background: url($home-squiggle--yellow) no-repeat;
+      background-position: top right;
+    }
+
+    .section__title {
+      color: #fff;
+    }
+
+    .home-about__content {
+      background-color: rgba(39,150,138,.9);
+      padding: 2rem;
+      margin: 0;
+    }
+
+    .home-about__heading {
+      color: #fff;
+      --highlight: var(--brand-yellow);
+
+      strong {
+        font-family: "Sofia Sans Condensed";
+        display: inline-block;
+      }
+    }
+  }
+}
